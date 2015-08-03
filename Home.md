@@ -8,4 +8,4 @@ Here you will find some additional resources.
 
 ### Topics
 
-[Sample Wiring Guide](https://github.com/agnash/peoples-pixel/wiki/Example-Wiring-Diagram)
+[Example Wiring Guide](https://github.com/agnash/peoples-pixel/wiki/Example-Wiring-Diagram)
