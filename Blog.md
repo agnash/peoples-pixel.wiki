@@ -2,4 +2,5 @@ The following are just some pictures I captured throughout different development
 
 
 1. First thing's first - just trying to make the Arduino and Raspberry-Pi talk to each other:
+![](https://drive.google.com/file/d/0B6o3jwhFvLAIR1dKZG1iNDNOZkk/view?usp=sharing)
 
