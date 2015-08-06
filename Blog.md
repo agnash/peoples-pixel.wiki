@@ -6,7 +6,7 @@ The following are just some pictures I captured throughout different development
 2. When the segment display and arcade button came I added them to the mix.
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAIdHZESkdoSllOT1U)
 
-3. The debut of the photo-booth was to be at a wedding. So, naturally, we waited until the night before to begin assembling the whole thing. Did I mention this was the first time we connected a camera to it to see how it would behave? I think we were pushing midnight when this shot was taken.
+3. The debut of the photo-booth was to be at a wedding. So, naturally, we waited until the night before to begin assembling the whole thing. Did I mention this was the first time we connected a camera to it to see how it would behave? I think we were pushing midnight when this shot was taken. The code was...not working yet.
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAIdmJSSFNDVWg1Zmc)
 
 4. Finally, things start going into the excellently crafted box.
