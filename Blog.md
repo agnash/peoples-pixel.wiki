@@ -22,7 +22,7 @@ The following are just some pictures I captured throughout different development
 
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAIcVAwbm9xb1YzelE)
 
-7. Somehow got the whole thing put together and working about 3 am.
+7. Somehow we got the whole thing put together and working at about 3 am.
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAIZzVhRnRHcmUyZXM)
 
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAISEFidWd5RTRKNTA)
