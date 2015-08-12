@@ -28,3 +28,4 @@ The following are just some pictures I captured throughout different development
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAISEFidWd5RTRKNTA)
 
 
+Copyright (c) 2015 Aaron Nash
