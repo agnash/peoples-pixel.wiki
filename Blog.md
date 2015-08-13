@@ -27,5 +27,8 @@ The following are just some pictures I captured throughout different development
 
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAISEFidWd5RTRKNTA)
 
+8. We added a one-time welcome image before demo day.
+![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAIX0d3Z3ViVWlxbW8)
+
 
 Copyright (c) 2015 Aaron Nash
