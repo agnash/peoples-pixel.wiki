@@ -14,17 +14,14 @@ The following are just some pictures I captured throughout different development
 
 5. After some soldering our fancy control [literal] board goes in.
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAIQXViNnJ4ZTEyNkU)
-
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAIS2tRVWpPM1JXM2M)
 
 6. At about 2 am we got things to start lighting up. All umbilical cords still attached.
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAId1doVlJxckFGbms)
-
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAIcVAwbm9xb1YzelE)
 
 7. Somehow we got the whole thing put together and working at about 3 am.
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAIZzVhRnRHcmUyZXM)
-
 ![](http://drive.google.com/uc?export=download&id=0B6o3jwhFvLAISEFidWd5RTRKNTA)
 
 8. We added a one-time welcome image before demo day.
